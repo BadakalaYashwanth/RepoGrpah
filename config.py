@@ -25,8 +25,6 @@ MAX_TREE_ITEMS: int = 100_000
 MAX_DISPLAY_FILES: int = 5_000
 MAX_PYTHON_FILE_SIZE_BYTES: int = 500_000  # 500 KB per Python file
 MAX_PYTHON_FILES_TO_ANALYZE: int = 100
-MAX_GRAPH_NODES: int = 150
-MAX_GRAPH_EDGES: int = 500
 
 # Directories excluded from analysis inventory
 IGNORED_DIRECTORIES: frozenset[str] = frozenset({
