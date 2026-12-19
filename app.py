@@ -50,7 +50,7 @@ def _analyze_repository(repo_url: str) -> None:
             if not branch:
                 st.warning("This repository has no default branch (it may be empty).")
                 st.session_state.pop("python_analysis", None)
-            st.session_state["analysis_result"] = {
+                st.session_state["analysis_result"] = {
                     "metadata": metadata,
                     "filtered": {"files": [], "directories": [], "excluded_count": 0, "truncated": False},
                     "stats": {"total_files": 0, "total_directories": 0, "excluded_items": 0, "extension_distribution": []},
